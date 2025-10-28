@@ -1,0 +1,14 @@
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\Изпитване 14.10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\Изпитване 14.10.AssemblyInfoInputs.cache
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\Изпитване 14.10.AssemblyInfo.cs
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\Изпитване 14.10.csproj.CoreCompileInputs.cache
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\bin\Debug\net8.0\Изпитване 14.10.exe
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\bin\Debug\net8.0\Изпитване 14.10.deps.json
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\bin\Debug\net8.0\Изпитване 14.10.runtimeconfig.json
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\bin\Debug\net8.0\Изпитване 14.10.dll
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\bin\Debug\net8.0\Изпитване 14.10.pdb
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\Изпитване 14.10.dll
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\refint\Изпитване 14.10.dll
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\Изпитване 14.10.pdb
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\Изпитване 14.10.genruntimeconfig.cache
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Изпитване 14.10\Изпитване 14.10\obj\Debug\net8.0\ref\Изпитване 14.10.dll

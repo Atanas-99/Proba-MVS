@@ -1,0 +1,14 @@
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\bin\Debug\net8.0\Prosti chisla.exe
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\bin\Debug\net8.0\Prosti chisla.deps.json
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\bin\Debug\net8.0\Prosti chisla.runtimeconfig.json
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\bin\Debug\net8.0\Prosti chisla.dll
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\bin\Debug\net8.0\Prosti chisla.pdb
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\Prosti chisla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\Prosti chisla.AssemblyInfoInputs.cache
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\Prosti chisla.AssemblyInfo.cs
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\Prosti chisla.csproj.CoreCompileInputs.cache
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\Prosti chisla.dll
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\refint\Prosti chisla.dll
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\Prosti chisla.pdb
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\Prosti chisla.genruntimeconfig.cache
+C:\Users\1212-8\Documents\Атанас 11а Honda racng\Prosti chisla\Prosti chisla\obj\Debug\net8.0\ref\Prosti chisla.dll
